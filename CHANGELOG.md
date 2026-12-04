@@ -5,6 +5,47 @@ job puts its section on the GitHub release (see "Release notes" in
 `CLAUDE.md`). Versions before 0.5.0 were published from a different
 repository.
 
+## v0.9.0
+
+ENCORE. Master's four styles are refitted, and the tone it sets after listening
+to your song is matched band by band. Your projects and presets load as before,
+but Master sounds different with the same settings, so listen again to anything
+you've mastered.
+
+### What's changed
+- ENCORE. Master: Balanced, Heavy, Bright and Warm are refitted, with less glue
+  and new tone values.
+- ENCORE. Master: after **Listen**, it moves each band toward the style's tone
+  by that band's own share of the difference (none in the lows, the most in
+  the air band), by 9 dB at most.
+- Built on ENCORE. Audio Processing v5.0.0. Vox, Verb, Equalize and Strum
+  sound exactly as in v0.8.1.
+
+### Downloads
+- **Mac** (Apple Silicon and Intel, macOS 11 or newer):
+  `ENCORE-VST-0.9.0-macos.pkg` installs VST3 and Audio Units (for Logic and
+  GarageBand). It isn't signed yet: the first time, macOS says it was
+  "Not Opened". Click **Done**, go to **System Settings > Privacy & Security**,
+  click **Open Anyway**, then open the installer again. Prefer copying files
+  yourself? Use `ENCORE-VST-0.9.0-macos.zip`.
+- **Windows** (10 and 11, 64-bit): `ENCORE-VST-0.9.0-windows-setup.exe`. If
+  SmartScreen warns you, click **More info**, then **Run anyway**. Or
+  `ENCORE-VST-0.9.0-windows-x64-vst3.zip` to copy the VST3s yourself. The
+  plugins are x64: on a Windows on Arm PC, load them in your DAW's x64 version.
+- **Linux and Raspberry Pi** (Raspberry Pi OS Bookworm or newer, Debian 12 or
+  newer, Ubuntu 22.04 or newer): `ENCORE-VST-0.9.0-linux-x64.tar.gz` (PCs) and
+  `ENCORE-VST-0.9.0-linux-arm64.tar.gz` (Raspberry Pi 4 and 5, 64-bit), with
+  VST3 and LV2. Copy the `.vst3` folders to `~/.vst3` and the `.lv2` folders to
+  `~/.lv2`.
+
+Each file has a `.sha256` next to it, to check the download. After
+installing, rescan plugins in your DAW.
+
+### Built on
+ENCORE. Audio Processing v5.0.0, which brings JUCE 9.0.5.
+
+Questions or problems: support@encoremusic.studio
+
 ## v0.8.1
 
 ENCORE. VST now uses ENCORE. Audio Processing v4.0.0, the same version as the
